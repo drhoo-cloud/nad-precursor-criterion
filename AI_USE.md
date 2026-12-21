@@ -1,33 +1,38 @@
 # Artificial intelligence use
 
-Supporting record for the AI declaration in the article.
+Supporting record for the article's *Declaration of generative AI and AI-assisted technologies in the manuscript preparation process*, which reads:
+
+> During the preparation of this work the authors used Claude (Anthropic) to improve language and readability and to write the plotting and calculation scripts in the deposited record. After using this tool, the authors reviewed and edited the content as needed and take full responsibility for the content of the publication.
 
 **Tool.** Claude (Anthropic).
 
-**What is the authors' own.** The equations, the parameters, the code and the interpretation are the authors' own. Every numerical output was verified by the authors against `verify_values.py` in this archive.
+## 1. Language and readability
 
-## Where the model assisted
+- Editing the text of the article for language and readability, including drafting the figure legends.
+- Reorganising the article for submission to *Biochemical Pharmacology*: moving the derivation, the enzyme-conditions table, the sensitivity sweep and the branch-assignment table into the in-article Appendices A to C, moving the remaining supporting material into this archive, and renumbering the references accordingly.
 
-- Laying out Figures 3 and 4 as two panels each, and aligning the shading of the elasticity panel with that of Figure 3.
-- Computing the entries of the measured-elasticity column of the output-ratio table (`data/table_S7_output_ratio.csv`).
-- Drafting the figure legends.
+## 2. Plotting and calculation scripts
 
-## Where the model was used to check
+The scripts in this archive were written with the model's assistance:
 
-The model was used to check every numerical claim against the primary sources. That audit produced three corrections:
+- `verify_values.py` — the calculations of equations 1 and 2 and every derived quantity.
+- `figure_1.py`, `figures_3_4.py`, `figure_prisma_flow.py`, `graphical_abstract.py` — the figures, including the two-panel layout of Figures 3 and 4.
+- `count_enzyme_mentions.py` — the enzyme-naming counts of Table 1C.
+
+The tables under `data/` that are computed rather than extracted (for example `data/figure4a_output_ratio.csv`) were produced by these scripts.
+
+## 3. Checking
+
+The model was also used to check numerical statements against the cited primary sources. Three corrections resulted, each checked against the source by the authors before it was made:
 
 1. The ceramide concentration of §5.3 was corrected from micromolar to millimolar.
 2. The direction of the fluorescence-lifetime change in §6.4 was reversed.
 3. The tissue nicotinamide measurements now cited for M₀ were located.
 
-**Each correction was checked against the source by the authors before it was made.**
+## 4. What the authors did and are responsible for
 
-The same audit reconciled the citation numbering of the deposited record with the article, and added the provenance notes to the enzyme-conditions table (Table B.1).
+The model, the equations, the choice of parameters and sources, and the interpretation are the authors'. The authors reviewed every script and every edit, verified every numerical output against `verify_values.py`, and take full responsibility for the content of the article and of this archive.
 
-## Restructuring for this journal
+## 5. What the model was not used for
 
-The article was reorganised from an earlier version for submission to *Biochemical Pharmacology*, whose policy limits supplementary data to video and audio. The model assisted in that restructuring: moving the derivation, the enzyme-conditions table, the sensitivity sweep and the branch-assignment table into in-article Appendices A to C, relocating the remaining supporting material into this archive, and renumbering the references accordingly. The authors reviewed the result in full.
-
-## Scope of this declaration
-
-No generative image model was used. The graphical abstract was built from geometric primitives, typeset text and a curve computed from the constants of Table 2; no third-party image was used. No new experimental data are reported in the article, and the model was not used to generate, impute or alter any data value.
+No generative AI tool was used to create or alter any image; the graphical abstract was built in code from geometric primitives, typeset text and a curve computed from the constants of Table 2, and no third-party image was used. No new experimental data are reported, and the model was not used to generate, impute or alter any data value.

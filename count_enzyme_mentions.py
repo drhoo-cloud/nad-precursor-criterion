@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-Reproduces the enzyme-naming counts of Table 1C and Appendix S7.7.
+Reproduces the enzyme-naming counts of Table 1C and AUDIT_NOTES.md section 7.
 
 Retrieves the 236 records of the primary search, maps them to PubMed Central,
 downloads the deposited full text, and counts mentions of NAMPT and NAPRT.

@@ -41,14 +41,15 @@ per-record mention counts.
 `data/figure1_plotted_values.csv` gives all nineteen points of Figure 1 with
 compound, branch, system, exposure, reference and value.
 `data/figure2_trial_nodes.csv` gives the node-by-node record of the five trials.
-The remaining CSV files are the numerical tables of the supplementary material.
+The remaining CSV files hold the rows behind Appendix Tables B.1, B.2 and C.1,
+the values behind Figure 4, and the further sweeps described in `README.md`.
 
 ## The figures
 
 ```bash
 python3 figure_1.py          # Figure 1
 python3 figures_3_4.py       # Figures 3 and 4, and their separate panels
-python3 figure_s2_prisma.py  # Supplementary Figure S2
+python3 figure_prisma_flow.py  # PRISMA-ScR flow of records
 python3 graphical_abstract.py
 ```
 
@@ -65,7 +66,7 @@ Four places, stated here rather than left to be found.
 **Two values are read from a figure of their source.** The mouse skin row of
 Figure 1 and the methylated-product fold-changes of Figure 2 are not printed as
 numbers anywhere in the papers they come from. Both are marked as read from a
-figure in the supplementary material, and the mouse row carries the abdominal
+figure in the source's own supplementary material, and the mouse row carries the abdominal
 control from the same panel so the comparison can be judged.
 
 **One source prints an impossible unit.** Elhassan 2019 gives its blood NAD⁺ and
@@ -77,14 +78,15 @@ acid mononucleotide entry of Figure 1 is marked ns. Every other entry is
 significant as reported.
 
 **One state is assumed rather than measured.** The depleted nuclear
-concentration, a fourfold fall, is an assumption; §5.3 states the single
-measurement that would confirm or overturn it, and `data/table_S1_sensitivity.csv`
-sweeps the derived quantities across the contested inputs. The direction of every
-one of them is invariant across those ranges.
+concentration, a fourfold fall, is an assumption; §6.4 and Table 3 state the
+measurement that would confirm or overturn it, and `data/table_B2_sensitivity.csv`
+sweeps the derived quantities across the contested inputs (Table B.2). At the
+resting concentration the conclusion is not invariant across those ranges; at the
+concentrations in use it is.
 
 ## What this repository does not contain
 
-The manuscript and supplementary text, which are subject to the publisher's
+The manuscript text, which is subject to the publisher's
 terms; the full text of any cited paper; and any generating script for Figure 2,
 which is a hand-drawn pathway schematic. Its source values are in
 `data/figure2_trial_nodes.csv`.

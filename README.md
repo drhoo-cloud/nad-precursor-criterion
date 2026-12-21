@@ -3,26 +3,25 @@
 Analysis code, literature-audit record and trial extraction for the review manuscript
 
 > **NAD⁺ precursors: route, product inhibition and deficit — not dose. A quantitative criterion tested against published dose–response data**
-> Sun Z\*, Nguyen TTM\*, Kim J-W, Wang X, Shin M-K, Yin C, Yim S-V, Yi T-H
+> Sun Z\*, Nguyen TTM\*, Kim J-W, Wang X, Shin MK, Yin C, Yim S-V, Yi T-H
 > \* joint first authors
 > Kyung Hee University, Republic of Korea, and Hubei University of Chinese Medicine, China
 
-This repository is Supplementary Code S1 of that manuscript. It reproduces every
+This repository is the deposited record cited by that manuscript. It reproduces every
 calculated value in the paper, carries the full coding record of the literature
 audit behind Table 1, and generates Figures 1, 3 and 4.
 
 No new experimental data were generated. Every input is taken from the published
-sources cited in the manuscript and is listed in Table 2 and in Supplementary
-Tables S1–S10.
+sources cited in the manuscript and is listed in Table 2, in Appendix Tables B.1,
+B.2 and C.1, and in the CSV files under `data/`.
 
 ## What this archive is, after the Biochemical Pharmacology restructure
 
-Biochemical Pharmacology accepts only video or audio as supplementary data. The derivation, the parameter
-table reported to the STRENDA standard, the sensitivity sweep and the branch-assignment table are therefore
-given as **Appendices A to C inside the article**, and everything else that supported the earlier
-supplementary document is deposited here. The article cites this archive as *the deposited record*.
+The derivation, the parameter table reported to the STRENDA standard, the sensitivity sweep and the
+branch-assignment table are given as **Appendices A to C inside the article**; the code, the audit record
+and the trial extraction are deposited here. The article cites this archive as *the deposited record*.
 
-`DEPOSIT_MAP.md` maps every one of those eighteen references to the file that answers it. Start there.
+`DEPOSIT_MAP.md` maps every one of those fifteen references to the file that answers it. Start there.
 
 ## What the model says
 
@@ -61,8 +60,10 @@ them.
 | `ETA` | highest published elasticity | 0.34 | measured |
 
 Sensitivity of every derived quantity to the contested inputs is tabulated in
-`data/table_S1_sensitivity.csv` and `data/table_S2_KS_alternative.csv`. The
-direction of every entry is invariant across the ranges swept there.
+`data/table_B2_sensitivity.csv` and `data/table_B2_KS_alternative.csv` (summarised
+in Table B.2). At the resting concentration the conclusion is not invariant: three
+of the nine parameter sets let η = 0.34 clear the threshold there. At the
+concentrations at which nicotinamide is actually used it is invariant across every row.
 
 ## Files
 
@@ -71,23 +72,30 @@ direction of every entry is invariant across the ranges swept there.
 | `verify_values.py` | prints every derived number quoted in the manuscript, beside the value printed in the paper |
 | `figure_1.py` | Figure 1 — every located measurement, by tissue, with the NAPRT column and the branch-and-state strip |
 | `figures_3_4.py` | Figures 3 and 4 from the model, and the separate panel files |
-| `figure_s2_prisma.py` | Supplementary Figure S2 — the PRISMA-ScR flow of records |
+| `figure_prisma_flow.py` | the PRISMA-ScR flow of records of the scoping audit (`figures/Figure_PRISMA_flow.eps`) |
 | `count_enzyme_mentions.py` | reproduces the enzyme-naming counts of Table 1C from PubMed and PubMed Central |
 | `_fontreg.py` | registers Nimbus Sans with matplotlib where fontconfig does not expose it |
 | `graphical_abstract.py` | the graphical abstract |
-| `data/` | the numerical tables of the supplementary material, as CSV |
+| `data/` | the extracted and computed tables, as CSV: `table_B1_*`, `table_B2_*` and `table_C1_*` hold the rows behind Appendix Tables B.1, B.2 and C.1; `figure1_*`, `figure2_*`, `figure4a_*` and `figure4b_*` the values behind those figures; `sweep_M0_thresholds.csv`, `output_grid_by_NAD.csv` and `located_series_verdicts.csv` further sweeps and the series assessed in §6.1 |
 | `audit/` | the scoping-audit record: PRISMA-ScR flow, coding manual, and the ten records that state the constraint |
-| `figures/` | output written by the scripts (EPS, 600 dpi TIFF, PNG preview) |
+| `figures/` | the two figures the article cites from this archive (below), and the output of the scripts once run |
 | `requirements.txt` | tested dependency versions |
 | `CITATION.cff`, `.zenodo.json` | citation and archive metadata |
 | `VERIFICATION.md` | how to check each kind of claim in the paper, and where judgement was exercised |
+| `DEPOSIT_MAP.md` | where each reference in the article to the deposited record is answered |
+| `AUDIT_NOTES.md`, `TRIAL_EXTRACTION.md`, `MODEL_NOTES.md` | the audit, the trial extraction and the contested parameters, in prose |
+| `AI_USE.md` | the record behind the article's AI declaration |
 | `UPLOAD_CHECKLIST.md` | what to verify before publishing a release, and what to update afterwards |
 
 **Figure 2 is a hand-drawn pathway schematic and has no generating script.** Its
 source values are in `data/figure2_trial_nodes.csv`.
 
-Every figure the scripts write is placed in `figures/`, which is empty in the
-repository and filled by running them.
+`figures/` holds two deposited figures that the article cites from this archive:
+`Figure_PRISMA_flow.eps`, the PRISMA-ScR flow of records (regenerated by
+`figure_prisma_flow.py`), and `Figure_trial_nodes_log.eps`, the node values of
+the five trials of Figure 2 on one logarithmic scale (no generating script; its
+values are in `data/figure2_trial_nodes.csv`). Everything else the scripts write
+is placed there when they are run and is not committed.
 
 ## The literature audit
 
@@ -104,7 +112,7 @@ repeated from the string alone.
 
 | File | What it is |
 |---|---|
-| `prisma_flow.csv` | records at each stage, matching Supplementary Figure S2 |
+| `prisma_flow.csv` | records at each stage, matching `figures/Figure_PRISMA_flow.eps` |
 | `coding_manual.csv` | the three axes and the rule applied to each |
 | `records_stating_inhibition_search1.csv` | the five records of the primary search, with PMID and how the statement appears |
 | `records_stating_inhibition_search2.csv` | the five of the second search |
@@ -121,7 +129,7 @@ pip install -r requirements.txt
 python3 verify_values.py            # every derived number, against the paper
 python3 figure_1.py         # Figure 1
 python3 figures_3_4.py       # Figures 3 and 4, and the panels
-python3 figure_s2_prisma.py # Supplementary Figure S2
+python3 figure_prisma_flow.py # PRISMA-ScR flow of records
 ```
 
 `verify_values.py` prints the manuscript's own value beside each computed one, so

@@ -1,6 +1,6 @@
 # Model notes: contested parameters, objections, and routes that require no rise
 
-Supporting record for §5.1 and §6.2 of the article, and for Appendix A.4. Reference numbers are omitted here deliberately; sources are named so that this file stays correct whatever the article's final numbering. The parameter sweeps are at `data/table_S2_KS_alternative.csv`, `data/table_S3_thresholds_by_M.csv`, `data/table_S5_eta_req_by_M.csv` and `data/table_S7_output_ratio.csv`; the in-article summary is Table B.2.
+Supporting record for §5.1 and §6.2 of the article, and for Appendix A.4. Reference numbers are omitted here deliberately; sources are named so that this file stays correct whatever the article's final numbering. The parameter sweeps are at `data/table_B2_KS_alternative.csv`, `data/sweep_M0_thresholds.csv`, `data/figure4b_eta_req_by_M.csv` and `data/figure4a_output_ratio.csv`; the in-article summary is Table B.2.
 
 ---
 
@@ -46,17 +46,7 @@ The sweeps over nuclear free NAD⁺ (N₀) and over the sirtuin Michaelis consta
 
 This is the reason the article's Limitations state the invariance claim at **the concentrations in use** rather than at the resting concentration. At M₀ the direction is not invariant; at the concentrations at which nicotinamide is actually applied it is, and by a wide margin.
 
-## 3. Two further objections to the compartment argument
-
-> **Drafted for this deposit and not yet carried through author verification.** The article's §5.1 refers two objections to this record. The ARR version of the manuscript referred the same two objections to its Appendix S5, which in fact contains only §1 above; the answer was never written out. What follows is the argument the article's own framework supplies. It should be checked by the authors against the primary sources before the deposit is published, or the referring sentence removed from §5.1.
-
-**That a biosensor reports free rather than bound NAD⁺.** This is true and is the reason the biosensor value is the one used. Michaelis–Menten kinetics are written in the free concentration of the substrate, so the quantity equation 1 requires is free nuclear NAD⁺ and not the total. The objection would bear on the argument only if the bound fraction were available to the enzyme, in which case the effective N₀ would be *higher* than 100 µmol L⁻¹ — which lowers the ceiling G_max and makes the amide branch harder to defend, not easier.
-
-**That the nuclear envelope equilibrates the nuclear and cytosolic pools.** Granting this does not restore the objector's figure. The biosensor reports each compartment separately and places the nuclear and cytosolic free concentrations near the Michaelis constants of the enzymes resident in each; equilibration between two compartments that both sit near 100 µmol L⁻¹ leaves N₀ near 100 µmol L⁻¹. It is the whole-cell measurement of 400–700 µmol L⁻¹, which sums free and bound across every compartment including the mitochondrion, that the objection would have to recover, and pore-mediated exchange of the free pool does not recover it.
-
-Neither objection moves the ceiling in the direction that would rescue the amide branch. The sweep of §1 above shows what would: a larger K_S. We adopt the smaller.
-
-## 4. A third route that requires no rise: methylation
+## 3. A third route that requires no rise: methylation
 
 Skin expresses nicotinamide N-methyltransferase, and two of nicotinamide's effects in irradiated keratinocytes were not reversed by NAMPT inhibition; those authors attributed them to the methylation product acting through NRF2.
 
