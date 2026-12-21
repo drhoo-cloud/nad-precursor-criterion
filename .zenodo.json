@@ -1,55 +1,20 @@
 {
   "title": "Analysis code, literature-audit record and trial extraction for: NAD+ precursors - route, product inhibition and deficit, not dose",
-  "description": "<p>Supporting record for the review manuscript (Biochemical Pharmacology submission, v4.0.0). The journal accepts only video or audio as supplementary data, so the derivation, the parameter table and the sensitivity sweep are given as Appendices A to C inside the article and everything else is deposited here. This archive therefore carries: the analysis code reproducing every derived value and every figure; the full coding record of the scoping audit of 297 full-text reviews, with the search strings, the coding manual, the per-record codes and the completed PRISMA-ScR checklist; the PRISMA-ScR flow diagram; the trial-by-trial extraction behind Figures 1 and 2; the branch-assignment and route record; and the artificial-intelligence use record. No new experimental data were generated; every input is taken from the published sources cited in the manuscript.</p>",
+  "description": "<p>Supporting record for the review manuscript (Biochemical Pharmacology submission, v4.0.1). The derivation, the parameter table and the sensitivity sweep are given as Appendices A to C inside the article; this archive is the deposited record that the article cites. It carries: the analysis code reproducing every derived value and every figure; the full coding record of the scoping audit of 297 full-text reviews, with the search strings, the coding manual, the per-record codes and the completed PRISMA-ScR checklist; the PRISMA-ScR flow diagram; the trial-by-trial extraction behind Figures 1 and 2; the branch-assignment and route record; and the artificial-intelligence use record. No new experimental data were generated; every input is taken from the published sources cited in the manuscript.</p>",
   "upload_type": "software",
   "license": "mit",
   "access_right": "open",
   "language": "eng",
   "creators": [
-    {
-      "name": "Sun, Zhengwang",
-      "affiliation": "Hubei University of Chinese Medicine"
-    },
-    {
-      "name": "Nguyen, Trang Thi Minh",
-      "affiliation": "Kyung Hee University"
-    },
-    {
-      "name": "Kim, Jae-Woo",
-      "affiliation": "Kyung Hee University"
-    },
-    {
-      "name": "Wang, Xinwei",
-      "affiliation": "Hubei University of Chinese Medicine"
-    },
-    {
-      "name": "Shin, Min-Kyung",
-      "affiliation": "Kyung Hee University"
-    },
-    {
-      "name": "Yin, Changshik",
-      "affiliation": "Kyung Hee University"
-    },
-    {
-      "name": "Yim, Sung-Vin",
-      "affiliation": "Kyung Hee University"
-    },
-    {
-      "name": "Yi, Tae-Hoo",
-      "affiliation": "Kyung Hee University",
-      "orcid": "0000-0001-9369-6542"
-    }
+    { "name": "Sun, Zhengwang", "affiliation": "Hubei University of Chinese Medicine" },
+    { "name": "Nguyen, Trang Thi Minh", "affiliation": "Kyung Hee University" },
+    { "name": "Kim, Jae-Woo", "affiliation": "Kyung Hee University" },
+    { "name": "Wang, Xinwei", "affiliation": "Hubei University of Chinese Medicine" },
+    { "name": "Shin, Min Kyung", "affiliation": "Kyung Hee University" },
+    { "name": "Yin, Changshik", "affiliation": "Kyung Hee University" },
+    { "name": "Yim, Sung-Vin", "affiliation": "Kyung Hee University" },
+    { "name": "Yi, Tae-Hoo", "affiliation": "Kyung Hee University", "orcid": "0000-0001-9369-6542" }
   ],
-  "keywords": [
-    "NAMPT",
-    "NAPRT",
-    "nicotinamide",
-    "niacin",
-    "NAD+",
-    "sirtuin 1",
-    "dose-response",
-    "scoping review",
-    "PRISMA-ScR"
-  ],
-  "version": "4.0.0"
+  "keywords": ["NAMPT", "NAPRT", "nicotinamide", "niacin", "NAD+", "sirtuin 1", "dose-response", "scoping review", "PRISMA-ScR"],
+  "version": "4.0.1"
 }
