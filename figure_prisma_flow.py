@@ -1,6 +1,6 @@
 import _fontreg  # register Nimbus Sans
 #!/usr/bin/env python3
-"""PRISMA-ScR flow of records for the scoping audit of section 1 (Table 1)."""
+"""PRISMA-ScR flow of records for the scoping audit of section 1 (Supplementary Table S3)."""
 import matplotlib; matplotlib.use('Agg')
 import matplotlib.pyplot as plt
 from matplotlib.patches import FancyBboxPatch, FancyArrowPatch
@@ -32,7 +32,7 @@ box(CX,62,CW,12,['Full text obtained','from PubMed Central  n = 150','by other m
 box(CX+CW+6,64,20,8,['Full text not','obtainable','n = 60'],fc='0.965',bold0=False,fs=FS-0.5)
 arrow(CX+CW,68,CX+CW+6,68)
 arrow(CX+CW/2,62,CX+CW/2,54)
-box(CX,42,CW,12,['Coded on two axes and one secondary axis','inhibitor named \u00d7 enzyme said to be inhibited','denominator for Table 1   n = 176'])
+box(CX,42,CW,12,['Coded on two axes and one secondary axis','inhibitor named \u00d7 enzyme said to be inhibited','denominator for Table S3   n = 176'])
 box(CX+CW+6,43,22,10,['Coded ineligible','on subject  n = 7','(retained in the','denominator)'],fc='0.965',bold0=False,fs=FS-1)
 arrow(CX+CW,48,CX+CW+6,48)
 arrow(CX+CW/2,42,CX+CW/2,34)

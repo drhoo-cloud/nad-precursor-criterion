@@ -1,6 +1,6 @@
 import _fontreg  # register Nimbus Sans
 # -*- coding: utf-8 -*-
-"""Graphical abstract, rebuilt on the new title and abstract.
+"""Graphical abstract, matched to the title of the B&P manuscript (v1.7).
    Elsevier spec: 13 x 5 cm landscape, >= 531 x 1328 px."""
 import matplotlib; matplotlib.use('Agg')
 import matplotlib.pyplot as plt
@@ -30,7 +30,7 @@ def t(x,y,s,size=5.4,color='black',weight='normal',ha='center',va='center',style
     ax.text(x,y,s,fontsize=size,color=color,ha=ha,va=va,fontweight=weight,style=style)
 
 # ---------- headline ----------
-t(65,47.0,'What raises tissue NAD$^{+}$ \u2014 a criterion, and the record against it',
+t(65,47.0,'What decides how far NAD$^{+}$ precursors can raise tissue NAD$^{+}$',
   size=8.0, weight='bold')
 
 Y0, Y1 = 9.5, 43.0            # block band
@@ -40,24 +40,25 @@ def header(x, n, label):
 # ================= 1. the constraint =================
 X0, X1 = 2, 41
 box(X0, Y0, X1-X0, Y1-Y0, 'white', LGREY, 0.7)
-header((X0+X1)/2, '1', 'The constraint')
+header((X0+X1)/2, '1', 'Metabolic branch and route')
 
-box(X0+2, 27.5, X1-X0-4, 8.2, BLUEBG, BLUE, 0.7)
-t((X0+X1)/2, 33.2, 'ACID branch  \u2192  NAPRT', size=5.7, color=BLUE, weight='bold')
-t((X0+X1)/2, 29.6, 'not inhibited', size=5.3, color=BLUE)
+box(X0+2, 30.4, X1-X0-4, 6.6, BLUEBG, BLUE, 0.7)
+t((X0+X1)/2, 35.0, 'ACID branch  \u2192  NAPRT', size=5.7, color=BLUE, weight='bold')
+t((X0+X1)/2, 32.0, 'not inhibited by NAD$^{+}$', size=5.2, color=BLUE)
 
-box(X0+2, 17.5, X1-X0-4, 8.2, REDBG, RED, 0.7)
-t((X0+X1)/2, 23.2, 'AMIDE branch  \u2192  NAMPT', size=5.7, color=RED, weight='bold')
-t((X0+X1)/2, 19.6, 'shut off by NAD$^{+}$ \u2014 efficiency \u00f7 46.5', size=5.3, color=RED)
+box(X0+2, 22.0, X1-X0-4, 6.6, REDBG, RED, 0.7)
+t((X0+X1)/2, 26.6, 'AMIDE branch  \u2192  NAMPT', size=5.7, color=RED, weight='bold')
+t((X0+X1)/2, 23.6, 'shut off by NAD$^{+}$ \u2014 efficiency \u00f7 46.5', size=5.2, color=RED)
 
-t((X0+X1)/2, 13.6, 'And the route decides which branch arrives:', size=5.0, color=GREY)
-t((X0+X1)/2, 11.4, 'oral amide branch returns as acid branch', size=5.0, color=GREY, weight='bold')
-t((X0+X1)/2, 9.0, 'after gut deamidation', size=5.0, color=GREY, weight='bold')
+box(X0+2, 11.6, X1-X0-4, 8.6, NEUT, LGREY, 0.6)
+t((X0+X1)/2, 17.8, 'route decides which branch arrives', size=5.0, color=GREY)
+t((X0+X1)/2, 15.4, 'oral amide branch reaches tissue', size=5.1, weight='bold')
+t((X0+X1)/2, 13.2, 'as acid branch after gut deamidation', size=5.1, weight='bold')
 
 # ================= 2. the conversion =================
 X0, X1 = 45.5, 84.5
 box(X0, Y0, X1-X0, Y1-Y0, 'white', LGREY, 0.7)
-header((X0+X1)/2, '2', 'The conversion')
+header((X0+X1)/2, '2', 'Tissue state and the criterion')
 
 box(X0+2, 30.0, X1-X0-4, 6.4, NEUT, LGREY, 0.6)
 t((X0+X1)/2, 34.4, 'gain has a ceiling the tissue sets', size=5.2, color=GREY)
@@ -75,7 +76,7 @@ t((X0+X1)/2, 13.4, '\u03b7  >  \u03b7$_{req}$', size=7.2, color=GREEN, weight='b
 # ================= 3. the verdict =================
 X0, X1 = 89, 128
 box(X0, Y0, X1-X0, Y1-Y0, 'white', LGREY, 0.7)
-header((X0+X1)/2, '3', 'The verdict')
+header((X0+X1)/2, '3', 'Dose: the verdict')
 
 # inset axes for the criterion plot
 px = fig.add_axes([ (X0+6.5)/130, 20.0/50, (X1-X0-11)/130, 17.0/50 ])
@@ -109,7 +110,7 @@ for x in (43.2, 86.7):
 
 # ---------- banner ----------
 box(2, 1.0, 126, 6.4, GREENBG, GREEN, 1.0)
-t(65, 4.2, 'Branch and state decide; the dose does not.',
+t(65, 4.2, 'Metabolic branch, route and tissue state decide; the dose does not.',
   size=7.0, color=GREEN, weight='bold')
 
 import os; os.makedirs('figures', exist_ok=True)

@@ -1,6 +1,6 @@
 # Scoping audit of the precursor review literature
 
-Supporting record for §1 and Table 1 of the article, and for the 1.31-fold value discussed at §4.1.
+Supporting record for §1 and Supplementary Table S3 of the article, and for the 1.31-fold value discussed at §4.1.
 
 The article reports that of 297 full-text reviews of NAD⁺ precursors published 2020–2026, ten state that NAMPT is subject to product or feedback inhibition and none converts that statement into a quantity. This file holds the question, the search, the eligibility and coding rules, the per-record results, the sensitivity analysis and the limitations. The machine-readable record — the retrieved list with PMIDs, the per-record codes on all three axes, the adjudication notes, the term counts and the completed PRISMA-ScR checklist — is under `audit/` in this archive.
 
@@ -46,7 +46,7 @@ Records whose subject was non-mammalian NAD metabolism (plant, fungal, bacterial
 | Full text not obtainable (abstract-level data only) | 60 |
 | Coded ineligible on subject at scoring | 7 |
 
-Percentages in Table 1 of the article are of 176.
+Percentages in Supplementary Table S3 of the article are of 176.
 
 ## 4. Coding manual
 

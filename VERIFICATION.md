@@ -17,7 +17,8 @@ crosses unity, the worked example of §5.1, and the figures quoted in §4.4. A
 mismatch is visible without opening the paper.
 
 None of these is a measurement. All of them are arithmetic on the five inputs
-above the rule in Table 2, which were measured or assumed by others.
+of Table 1, which were measured or assumed by others; the derived values are
+collected in Supplementary Table A.1.
 
 ## The literature audit
 
@@ -27,7 +28,7 @@ python3 count_enzyme_mentions.py
 
 The search string returns 236 records, and the PubMed Central mapping returns the
 same 150 full texts, so the retrieval step can be repeated from the string alone.
-The script reports the enzyme-naming counts of Table 1C under two scopes: the
+The script reports the enzyme-naming counts of Supplementary Table S3, panel C, under two scopes: the
 article body, which is the scope quoted in the manuscript, and the whole
 deposited record. The asymmetry holds under both.
 
@@ -41,7 +42,7 @@ per-record mention counts.
 `data/figure1_plotted_values.csv` gives all nineteen points of Figure 1 with
 compound, branch, system, exposure, reference and value.
 `data/figure2_trial_nodes.csv` gives the node-by-node record of the five trials.
-The remaining CSV files hold the rows behind Appendix Tables B.1, B.2 and C.1,
+The remaining CSV files hold the rows behind Supplementary Tables B.1, B.2 and C.1,
 the values behind Figure 4, and the further sweeps described in `README.md`.
 
 ## The figures
@@ -78,9 +79,9 @@ acid mononucleotide entry of Figure 1 is marked ns. Every other entry is
 significant as reported.
 
 **One state is assumed rather than measured.** The depleted nuclear
-concentration, a fourfold fall, is an assumption; §6.4 and Table 3 state the
+concentration, a fourfold fall, is an assumption; §6.4 states the
 measurement that would confirm or overturn it, and `data/table_B2_sensitivity.csv`
-sweeps the derived quantities across the contested inputs (Table B.2). At the
+sweeps the derived quantities across the contested inputs (Supplementary Table B.2). At the
 resting concentration the conclusion is not invariant across those ranges; at the
 concentrations in use it is.
 

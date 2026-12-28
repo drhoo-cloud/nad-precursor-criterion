@@ -10,31 +10,32 @@ plt.rcParams['mathtext.rm']=FONT
 plt.rcParams['mathtext.it']=FONT+':italic'
 BLUE=(0.122,0.435,0.706); RED=(0.722,0.122,0.18); GREY='0.45'
 # ('R', agent, model, exposure, ref, value, branch, depleted, naprt)
+# ref = reference number in the Biomedicine & Pharmacotherapy manuscript (v1.6)
 #   naprt: 'Y' measured in that system, '-' not measured
 R=[('H','HUMAN SKIN, topical',),
- ('R','Myristyl nicotinate 5%','Forearm','12 wk, 5%','5,6',1.25,'A',False,'\u2014'),
- ('R','Niacinamide 4%','Forearm','8 wk, 4%','5',1.00,'M',False,'\u2014'),
+ ('R','Myristyl nicotinate 5%','Forearm','12 wk, 5%','12,13',1.25,'A',False,'\u2014'),
+ ('R','Niacinamide 4%','Forearm','8 wk, 4%','12',1.00,'M',False,'\u2014'),
  ('H','MOUSE SKIN, topical',),
- ('R','Myristyl nicotinate','Dorsum','1%, 3 d','70',1.39,'A',False,'\u2014'),
+ ('R','Myristyl nicotinate','Dorsum','1%, 3 d','69',1.39,'A',False,'\u2014'),
  ('H','CULTURED CELLS, 6 h',),
- ('R','Nicotinic acid','HEK293','5\u201310 \u00b5M','15',2.00,'A',False,'Y'),
- ('R','Nicotinamide','HEK293','20 \u00b5M','15',1.00,'M',False,'Y'),
- ('R','Nicotinamide','HEK293','5 mM','15',1.31,'M',False,'Y'),
- ('R','Nicotinic acid','NHEK','10 \u00b5M','19',1.30,'A',False,'\u2014'),
- ('R','Nicotinic acid + FK866','NHEK','10 \u00b5M','19',1.30,'A',False,'\u2014'),
- ('R','Nicotinic acid mononucleotide','NHEK','30\u2013100 \u00b5M (ns)','19',1.50,'A',False,'\u2014'),
- ('R','Nicotinic acid riboside','NHEK','100 \u00b5M','19',1.10,'A',False,'\u2014'),
- ('R','Nicotinamide','NHEK','100 \u00b5M','19',0.95,'M',False,'\u2014'),
- ('R','Nicotinamide mononucleotide','NHEK','100 \u00b5M','19',1.00,'M',False,'\u2014'),
- ('R','Nicotinamide riboside','NHEK','100 \u00b5M','19',1.00,'M',False,'\u2014'),
+ ('R','Nicotinic acid','HEK293','5\u201310 \u00b5M','5',2.00,'A',False,'Y'),
+ ('R','Nicotinamide','HEK293','20 \u00b5M','5',1.00,'M',False,'Y'),
+ ('R','Nicotinamide','HEK293','5 mM','5',1.31,'M',False,'Y'),
+ ('R','Nicotinic acid','NHEK','10 \u00b5M','24',1.30,'A',False,'\u2014'),
+ ('R','Nicotinic acid + FK866','NHEK','10 \u00b5M','24',1.30,'A',False,'\u2014'),
+ ('R','Nicotinic acid mononucleotide','NHEK','30\u2013100 \u00b5M (ns)','24',1.50,'A',False,'\u2014'),
+ ('R','Nicotinic acid riboside','NHEK','100 \u00b5M','24',1.10,'A',False,'\u2014'),
+ ('R','Nicotinamide','NHEK','100 \u00b5M','24',0.95,'M',False,'\u2014'),
+ ('R','Nicotinamide mononucleotide','NHEK','100 \u00b5M','24',1.00,'M',False,'\u2014'),
+ ('R','Nicotinamide riboside','NHEK','100 \u00b5M','24',1.00,'M',False,'\u2014'),
  ('H','HUMAN SKELETAL MUSCLE, oral',),
- ('R','Niacin, myopathy patients','Vastus lateralis','750\u20131000 mg/d, 10 mo','22',2.30,'A',True,'\u2014'),
- ('R','Niacin, healthy controls','Vastus lateralis','750\u20131000 mg/d, 4 mo','22',1.00,'A',False,'\u2014'),
- ('R','Nicotinamide riboside','Vastus lateralis','1 g/d, 21 d','23',1.07,'M',False,'\u2014'),
- ('R','Nicotinamide riboside','Vastus lateralis','1 g/d, 6 wk','24',0.91,'M',False,'\u2014'),
+ ('R','Niacin, myopathy patients','Vastus lateralis','750\u20131000 mg/d, 10 mo','45',2.30,'A',True,'\u2014'),
+ ('R','Niacin, healthy controls','Vastus lateralis','750\u20131000 mg/d, 4 mo','45',1.00,'A',False,'\u2014'),
+ ('R','Nicotinamide riboside','Vastus lateralis','1 g/d, 21 d','3',1.07,'M',False,'\u2014'),
+ ('R','Nicotinamide riboside','Vastus lateralis','1 g/d, 6 wk','40',0.91,'M',False,'\u2014'),
  ('H','MOUSE SKELETAL MUSCLE, aged, oral',),
- ('R','Nicotinic acid','Tibialis anterior','5 wk','35',2.70,'A',True,'\u2014'),
- ('R','Nicotinic acid','Soleus','5 wk','35',1.37,'A',True,'\u2014')]
+ ('R','Nicotinic acid','Tibialis anterior','5 wk','4',2.70,'A',True,'\u2014'),
+ ('R','Nicotinic acid','Soleus','5 wk','4',1.37,'A',True,'\u2014')]
 n=len(R); FS=8.0
 W=190/25.4; RH=0.205; TOPPAD=0.42; BOTPAD=0.76
 SH=0.86                       # strip block height (in)
@@ -90,8 +91,8 @@ i1,i2=6,8; xb=2.80
 ax.plot([xb-0.06,xb,xb,xb-0.06],[n-1-i1,n-1-i1,n-1-i2,n-1-i2],color=GREY,lw=0.8,
         clip_on=False,zorder=2)
 # the bracket is explained in the legend; no inline label
-fig.text(PL+(0.978-PL)*((0.80-XLO)/(XHI-XLO)),fy(-0.12),'no change',
-         fontsize=FS-0.5,color='0.35',ha='center',va='center')
+fig.text(PL+(0.978-PL)*((0.975-XLO)/(XHI-XLO)),fy(-0.12),'no change',
+         fontsize=FS-0.5,color='0.35',ha='right',va='center')
 
 # ---- strip: the same measurements regrouped by branch and state ----
 sx=fig.add_axes([PL,(BOTPAD+0.16)/H,0.978-PL,(SH-0.30)/H])

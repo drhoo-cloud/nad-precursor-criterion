@@ -4,20 +4,20 @@ Item,Section,What is reported,Where
 3,Rationale,The constraint is stated in the field but never costed.,"§1 (The constraint, and where the field has placed it)"
 4,Objectives,"One question in PCC terms; population, concept and context stated.","§1 (The constraint, and where the field has placed it); AUDIT_NOTES.md §1"
 5,Protocol and registration,No protocol was registered; stated explicitly.,AUDIT_NOTES.md §1
-6,Eligibility criteria,"Reviews 2020–2026, NAD in title with a precursor term; subject-ineligible records coded at scoring.",Table 1 notes; AUDIT_NOTES.md §3
-7,Information sources,"PubMed, mapped to PubMed Central for full text; institutional subscription otherwise.",Table 1 notes; AUDIT_NOTES.md §§2–3
+6,Eligibility criteria,"Reviews 2020–2026, NAD in title with a precursor term; subject-ineligible records coded at scoring.",Supplementary Table S3 notes; AUDIT_NOTES.md §3
+7,Information sources,"PubMed, mapped to PubMed Central for full text; institutional subscription otherwise.",Supplementary Table S3 notes; AUDIT_NOTES.md §§2–3
 8,Search,"Full search string given verbatim, no language restriction.",AUDIT_NOTES.md §2
 9,Selection of sources of evidence,Automated keyword screen followed by human adjudication of every flagged passage.,AUDIT_NOTES.md §4; audit/screen_adjudication.csv
-10,Data charting process,Two primary axes and one secondary axis; 32 records read in full duplicate.,"Table 1 notes; AUDIT_NOTES.md §§4, 7"
-11,Data items,Chemical species named as inhibitor; enzyme said to be inhibited; branch stratification.,Table 1; audit/coding_manual.csv
+10,Data charting process,Two primary axes and one secondary axis; 32 records read in full duplicate.,"Supplementary Table S3 notes; AUDIT_NOTES.md §§4, 7"
+11,Data items,Chemical species named as inhibitor; enzyme said to be inhibited; branch stratification.,Supplementary Table S3; audit/coding_manual.csv
 12,Critical appraisal,"Not applicable. The audit records what reviews state, not whether they are right.",AUDIT_NOTES.md §1
-13,Synthesis of results,Counts and cross-classification; no quantitative pooling.,"Table 1; §1 (The constraint, and where the field has placed it)"
+13,Synthesis of results,Counts and cross-classification; no quantitative pooling.,"Supplementary Table S3; §1 (The constraint, and where the field has placed it)"
 14,Selection of sources of evidence,"236 identified, 176 full text obtained, 60 not obtainable, 7 ineligible on subject.",figures/Figure_PRISMA_flow.eps; audit/prisma_flow.csv
-15,Characteristics of sources,Publication type restricted to review at index level; period and title restriction stated.,Table 1 notes; AUDIT_NOTES.md §2
+15,Characteristics of sources,Publication type restricted to review at index level; period and title restriction stated.,Supplementary Table S3 notes; AUDIT_NOTES.md §2
 16,Critical appraisal within sources,Not applicable (see item 12).,—
 17,Results of individual sources,The ten records that state the constraint are listed with PMID and how the statement appears.,"AUDIT_NOTES.md §§5, 9; audit/records_stating_inhibition_search1.csv, audit/records_stating_inhibition_search2.csv"
-18,Synthesis of results,"Five state it, twelve place it downstream, none converts it; naming ratio 5.8 to 1.","Table 1; §1 (The constraint, and where the field has placed it)"
-19,Summary of evidence,Ten reviews in 297 state the constraint and none turns it into a number.,"§1 (The constraint, and where the field has placed it); Table 1"
+18,Synthesis of results,"Five state it, twelve place it downstream, none converts it; naming ratio 5.8 to 1.","Supplementary Table S3; §1 (The constraint, and where the field has placed it)"
+19,Summary of evidence,Ten reviews in 297 state the constraint and none turns it into a number.,"§1 (The constraint, and where the field has placed it); Supplementary Table S3"
 20,Limitations,"Five, of which the first two work against the result reported.","§1 (The constraint, and where the field has placed it); AUDIT_NOTES.md §8"
 21,Conclusions,"The gap the review fills, and what §5 supplies.","§1 (The constraint, and where the field has placed it)"
 22,Funding,Stated on the title page; no role of the funder in the audit.,Title page

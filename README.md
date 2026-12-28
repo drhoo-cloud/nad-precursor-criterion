@@ -2,26 +2,26 @@
 
 Analysis code, literature-audit record and trial extraction for the review manuscript
 
-> **NAD⁺ precursors: route, product inhibition and deficit — not dose. A quantitative criterion tested against published dose–response data**
+> **NAD⁺ precursors depend on metabolic branch, route and tissue state, not dose: a quantitative criterion from NAMPT feedback and sirtuin product inhibition**
 > Sun Z\*, Nguyen TTM\*, Kim J-W, Wang X, Shin MK, Yin C, Yim S-V, Yi T-H
 > \* joint first authors
 > Kyung Hee University, Republic of Korea, and Hubei University of Chinese Medicine, China
 
 This repository is the deposited record cited by that manuscript. It reproduces every
 calculated value in the paper, carries the full coding record of the literature
-audit behind Table 1, and generates Figures 1, 3 and 4.
+audit behind Supplementary Table S3, and generates Figures 1, 3 and 4.
 
 No new experimental data were generated. Every input is taken from the published
-sources cited in the manuscript and is listed in Table 2, in Appendix Tables B.1,
-B.2 and C.1, and in the CSV files under `data/`.
+sources cited in the manuscript and is listed in Table 1, in Supplementary Tables
+B.1, B.2 and C.1, and in the CSV files under `data/`.
 
-## What this archive is, after the Biochemical Pharmacology restructure
+## What this archive is, for the Biomedicine & Pharmacotherapy submission
 
 The derivation, the parameter table reported to the STRENDA standard, the sensitivity sweep and the
-branch-assignment table are given as **Appendices A to C inside the article**; the code, the audit record
-and the trial extraction are deposited here. The article cites this archive as *the deposited record*.
+branch-assignment table are given as **Supplementary Appendices A to C** of the article, with the audit
+counts as Supplementary Table S3; the code, the audit record and the trial extraction are deposited here. The article cites this archive as *the deposited record*.
 
-`DEPOSIT_MAP.md` maps every one of those fifteen references to the file that answers it. Start there.
+`DEPOSIT_MAP.md` maps every one of those references to the file that answers it. Start there.
 
 ## What the model says
 
@@ -47,8 +47,8 @@ M+         = K_S·K_i/N0                   where eta_req crosses unity
 ### Parameter dictionary — the single source of truth
 
 Replacing this block regenerates every output consistently. These five values are
-the rows above the rule in Table 2; everything else in the paper is arithmetic on
-them.
+the inputs of Table 1; everything else in the paper is arithmetic on them
+(Supplementary Table A.1).
 
 | Symbol | Quantity | Value | Status |
 |---|---|---|---|
@@ -61,7 +61,7 @@ them.
 
 Sensitivity of every derived quantity to the contested inputs is tabulated in
 `data/table_B2_sensitivity.csv` and `data/table_B2_KS_alternative.csv` (summarised
-in Table B.2). At the resting concentration the conclusion is not invariant: three
+in Supplementary Table B.2). At the resting concentration the conclusion is not invariant: three
 of the nine parameter sets let η = 0.34 clear the threshold there. At the
 concentrations at which nicotinamide is actually used it is invariant across every row.
 
@@ -71,12 +71,12 @@ concentrations at which nicotinamide is actually used it is invariant across eve
 |---|---|
 | `verify_values.py` | prints every derived number quoted in the manuscript, beside the value printed in the paper |
 | `figure_1.py` | Figure 1 — every located measurement, by tissue, with the NAPRT column and the branch-and-state strip |
-| `figures_3_4.py` | Figures 3 and 4 from the model, and the separate panel files |
+| `figures_3_4.py` | Figures 3 and 4 from the model, as submitted (logarithmic nicotinamide axes, 1 µmol L⁻¹ to 30 mmol L⁻¹), and the separate panel files |
 | `figure_prisma_flow.py` | the PRISMA-ScR flow of records of the scoping audit (`figures/Figure_PRISMA_flow.eps`) |
-| `count_enzyme_mentions.py` | reproduces the enzyme-naming counts of Table 1C from PubMed and PubMed Central |
+| `count_enzyme_mentions.py` | reproduces the enzyme-naming counts of Supplementary Table S3, panel C from PubMed and PubMed Central |
 | `_fontreg.py` | registers Nimbus Sans with matplotlib where fontconfig does not expose it |
 | `graphical_abstract.py` | the graphical abstract |
-| `data/` | the extracted and computed tables, as CSV: `table_B1_*`, `table_B2_*` and `table_C1_*` hold the rows behind Appendix Tables B.1, B.2 and C.1; `figure1_*`, `figure2_*`, `figure4a_*` and `figure4b_*` the values behind those figures; `sweep_M0_thresholds.csv`, `output_grid_by_NAD.csv` and `located_series_verdicts.csv` further sweeps and the series assessed in §6.1 |
+| `data/` | the extracted and computed tables, as CSV: `table_B1_*`, `table_B2_*` and `table_C1_*` hold the rows behind Supplementary Tables B.1, B.2 and C.1; `figure1_*`, `figure2_*`, `figure4a_*` and `figure4b_*` the values behind those figures; `sweep_M0_thresholds.csv`, `output_grid_by_NAD.csv` and `located_series_verdicts.csv` further sweeps and the series assessed in §6.1 |
 | `audit/` | the scoping-audit record: PRISMA-ScR flow, coding manual, and the ten records that state the constraint |
 | `figures/` | the two figures the article cites from this archive (below), and the output of the scripts once run |
 | `requirements.txt` | tested dependency versions |
@@ -99,7 +99,7 @@ is placed there when they are run and is not committed.
 
 ## The literature audit
 
-`audit/` holds the record behind Table 1 and §1. PubMed was searched for reviews
+`audit/` holds the record behind Supplementary Table S3 and §1. PubMed was searched for reviews
 published 2020–2026 carrying NAD in the title with any vitamin B3 precursor term
 (236 records, full text obtained for 176); a second search of the same period
 requiring a precursor term in the title instead added 121. Across 297 full-text

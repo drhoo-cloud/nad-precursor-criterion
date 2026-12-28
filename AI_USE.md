@@ -9,7 +9,7 @@ Supporting record for the article's *Declaration of generative AI and AI-assiste
 ## 1. Language and readability
 
 - Editing the text of the article for language and readability, including drafting the figure legends.
-- Reorganising the article for submission to *Biochemical Pharmacology*: moving the derivation, the enzyme-conditions table, the sensitivity sweep and the branch-assignment table into the in-article Appendices A to C, moving the remaining supporting material into this archive, and renumbering the references accordingly.
+- Reorganising the article for submission to *Biomedicine & Pharmacotherapy*: moving the derivation, the enzyme-conditions table, the sensitivity sweep, the branch-assignment table and the audit counts into the Supplementary Material (Appendices A to C, Supplementary Table S3), moving the remaining supporting material into this archive, and correcting the reference numbering accordingly.
 
 ## 2. Plotting and calculation scripts
 
@@ -17,7 +17,7 @@ The scripts in this archive were written with the model's assistance:
 
 - `verify_values.py` — the calculations of equations 1 and 2 and every derived quantity.
 - `figure_1.py`, `figures_3_4.py`, `figure_prisma_flow.py`, `graphical_abstract.py` — the figures, including the two-panel layout of Figures 3 and 4.
-- `count_enzyme_mentions.py` — the enzyme-naming counts of Table 1C.
+- `count_enzyme_mentions.py` — the enzyme-naming counts of Supplementary Table S3, panel C.
 
 The tables under `data/` that are computed rather than extracted (for example `data/figure4a_output_ratio.csv`) were produced by these scripts.
 
@@ -35,4 +35,4 @@ The model, the equations, the choice of parameters and sources, and the interpre
 
 ## 5. What the model was not used for
 
-No generative AI tool was used to create or alter any image; the graphical abstract was built in code from geometric primitives, typeset text and a curve computed from the constants of Table 2, and no third-party image was used. No new experimental data are reported, and the model was not used to generate, impute or alter any data value.
+No generative AI tool was used to create or alter any image; the graphical abstract was built in code from geometric primitives, typeset text and a curve computed from the constants of Table 1, and no third-party image was used. No new experimental data are reported, and the model was not used to generate, impute or alter any data value.

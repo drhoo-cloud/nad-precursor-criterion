@@ -1,6 +1,6 @@
 # Model notes: contested parameters, objections, and routes that require no rise
 
-Supporting record for §5.1 and §6.2 of the article, and for Appendix A.4. Reference numbers are omitted here deliberately; sources are named so that this file stays correct whatever the article's final numbering. The parameter sweeps are at `data/table_B2_KS_alternative.csv`, `data/sweep_M0_thresholds.csv`, `data/figure4b_eta_req_by_M.csv` and `data/figure4a_output_ratio.csv`; the in-article summary is Table B.2.
+Supporting record for §5.1 and §6.2 of the article, and for Supplementary Appendix A.4. Reference numbers are omitted here deliberately; sources are named so that this file stays correct whatever the article's final numbering. The parameter sweeps are at `data/table_B2_KS_alternative.csv`, `data/sweep_M0_thresholds.csv`, `data/figure4b_eta_req_by_M.csv` and `data/figure4a_output_ratio.csv`; the article's summary is Supplementary Table B.2.
 
 ---
 
@@ -12,7 +12,7 @@ Two values circulate for the Michaelis constant of SIRT1 for NAD⁺.
 
 The objection uses **90 µmol L⁻¹**, a figure gathered from the literature without the conditions under which it was measured, and the estimates behind it span more than tenfold.
 
-We use **29 ± 3 µmol L⁻¹**, measured in a single study that states its conditions: 0.2 µmol L⁻¹ enzyme, 20 mmol L⁻¹ sodium phosphate at pH 7.5, 37 °C, reversed-phase chromatographic quantification, n ≥ 3 with the standard deviation of the mean (Table 2; Table B.1).
+We use **29 ± 3 µmol L⁻¹**, measured in a single study that states its conditions: 0.2 µmol L⁻¹ enzyme, 20 mmol L⁻¹ sodium phosphate at pH 7.5, 37 °C, reversed-phase chromatographic quantification, n ≥ 3 with the standard deviation of the mean (Table 1; Supplementary Table B.1).
 
 ### The choice goes against us
 

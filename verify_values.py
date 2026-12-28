@@ -2,12 +2,12 @@
 """
 Reproduces every derived number quoted in the manuscript.
 
-    NAD+ precursors: route, product inhibition and deficit - not dose.
-    A quantitative criterion tested against published dose-response data
+    NAD+ precursors depend on metabolic branch, route and tissue state, not dose:
+    a quantitative criterion from NAMPT feedback and sirtuin product inhibition
 
 Run:  python3 verify_values.py
 Nothing here is a measurement. Every number below is arithmetic on the five
-inputs of Table 2, which were measured or assumed by others.
+inputs of Table 1, which were measured or assumed by others.
 """
 K_S, K_I = 29.0, 175.0          # SIRT1: Michaelis constant, nicotinamide Ki
 N_UN, N_DP = 100.0, 25.0        # nuclear free NAD+, unstressed / fourfold depleted
@@ -26,10 +26,10 @@ def out(M, N0, eta=ETA):
     return gain(N0 * (M / M0) ** eta, N0) * penalty(M)
 
 R = lambda x: round(x, 2)
-print("Table 2 -- inputs (measured or assumed elsewhere)")
+print("Table 1 -- inputs (measured or assumed elsewhere)")
 print(f"  K_S {K_S:.0f}   K_i {K_I:.0f}   N0 {N_UN:.0f} / {N_DP:.0f}   M0 {M0:.0f}  umol/L")
 
-print("\nTable 2 -- derived            unstressed  depleted   ratio   manuscript")
+print("\nTable A.1 -- derived          unstressed  depleted   ratio   manuscript")
 print(f"  G_max                        {G_max(N_UN):.2f}       {G_max(N_DP):.2f}"
       f"      {G_max(N_DP)/G_max(N_UN):.1f}x    1.29 / 2.16, 1.7x  (5.2)")
 print(f"  M* (umol/L)                  {M_star(N_UN):.0f}         {M_star(N_DP):.0f}"

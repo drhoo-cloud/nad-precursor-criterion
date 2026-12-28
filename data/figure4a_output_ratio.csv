@@ -1,7 +1,12 @@
 M (µmol L⁻¹),"A/A0, unstressed","A/A0, depleted",Defining expression
+1,0.7819 (−21.8%),0.5368 (−46.3%),equation 1
+10,1.0057 (+0.6%),0.8913 (−10.9%),equation 1
 30 (resting),1.0000,1.0000,"equation 1, by construction"
 39.1,—,1.0039 (+0.4%),maximum; η = ηreq(M)
 60,0.9156 (−8.4%),0.9832 (−1.7%),equation 1
 100,0.8063 (−19.4%),0.9095 (−9.0%),equation 1
 300,0.4916 (−50.8%),0.6092 (−39.1%),equation 1
 1000,0.2069 (−79.3%),0.2787 (−72.1%),equation 1
+3000,0.0785 (−92.1%),0.1123 (−88.8%),equation 1
+10000,0.0250 (−97.5%),0.0375 (−96.3%),equation 1
+30000,0.0085 (117-fold below),0.0132 (76-fold below),equation 1; upper edge of the band used on skin
